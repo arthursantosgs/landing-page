@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(255, 216, 154);
+}
+
+body {
+    background-color: #fff5a6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url(cakes.gif);
+    background-size: 50%;
+}
+
+.landing-pai {
+    display: flex;
+    width: 1000px;
+    height: 750px;
+    background-color: rgb(237, 56, 56);
+    box-shadow: 15px 15px 30px rgb(126, 35, 35);
+    border-radius: 50px;
+}
+
+.lado-esquerdo {
+    width: 60%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.lado-direito {
+    width: 60%;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lado-direito img {
+    filter: drop-shadow(-15px 15px 20px rgb(255, 255, 255));
+}
+
+.lado-esquerdo h2 {
+    font-size: 30px;
+}
+
+.lado-esquerdo img {
+    height: 120px;
+    width: 150px;
+}
+
+.texto {
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+.dados {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.subtitle span {
+    color: #ffffff;
+}
+
+.destaque {
+    color: #ffffff;
+}
+
+.dados input {
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.dados button {
+    margin: 5px;
+    padding: 10px 30px;
+    background-color: rgb(255, 217, 120);
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    font-weight: 600;
+    border: 0;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.dados button:hover {
+    background-color: rgb(253, 230, 115);
+    color: rgb(252, 80, 80);
+    box-shadow: 0px 0px 50px #ffffff;
+    transform: 0.10s scale(1.30);
+}
